@@ -2,8 +2,6 @@
 
 Desenvolvedor de software formado em Análise e Desenvolvimento de Sistemas pela FIAP (2026). Caieiras - SP.
 
-Construo APIs em Java, C# e TypeScript, interfaces em React e apps Android em Kotlin. Nos projetos mais recentes trabalhei com concorrência e consistência de dados em transações financeiras, e com apps Android ligados a APIs que eu mesmo escrevi. Procuro uma vaga júnior em desenvolvimento ou QA.
-
 ### Tecnologias
 
 **Linguagens**
