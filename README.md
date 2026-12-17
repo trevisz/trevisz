@@ -1,6 +1,6 @@
 ## João Victor Trevisan
 
-Desenvolvedor de software formado em Análise e Desenvolvimento de Sistemas pela FIAP (2026). Caieiras - SP.
+Desenvolvedor de software formado em Análise e Desenvolvimento de Sistemas pela FIAP (2026).
 
 ### Tecnologias
 
