@@ -2,6 +2,8 @@
 
 Desenvolvedor de software formado em Análise e Desenvolvimento de Sistemas pela FIAP (2026). Caieiras - SP.
 
+Construo APIs em Java, C# e TypeScript, interfaces em React e apps Android em Kotlin. Nos projetos mais recentes trabalhei com concorrência e consistência de dados em transações financeiras, e com apps Android ligados a APIs que eu mesmo escrevi. Procuro uma vaga júnior em desenvolvimento ou QA.
+
 ### Tecnologias
 
 **Linguagens**
@@ -52,11 +54,10 @@ Desenvolvedor de software formado em Análise e Desenvolvimento de Sistemas pela
 ![Postman](https://img.shields.io/badge/Postman-111111?style=flat-square&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white)
 
-### Linguagens e atividade
+### Linguagens
 
 <p align="left">
   <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trevisz&layout=compact&langs_count=6&exclude_repo=JARVISHome&hide=html,css,dockerfile&hide_border=true&bg_color=0d1117&title_color=f5f5f5&text_color=a3a3a3&custom_title=Linguagens%20mais%20usadas" />
-  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=trevisz&show_icons=true&include_all_commits=true&hide=stars,issues&show=prs_merged&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=f5f5f5&text_color=a3a3a3&icon_color=a3a3a3&custom_title=Atividade%20no%20GitHub" />
 </p>
 
 ### Projetos em destaque
